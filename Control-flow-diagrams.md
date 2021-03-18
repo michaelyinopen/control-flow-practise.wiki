@@ -1,6 +1,6 @@
 ## GetCurrentWarrantyCaseVerification
 
-[[/images/ControlFlowPractise-GetCurrentWarrantyCaseVerification-sized.svg|alt=GetCurrentWarrantyCaseVerification]]
+[[/images/GetCurrentWarrantyCaseVerification-sized.svg|alt=GetCurrentWarrantyCaseVerification]]
 
 ## Verify
 
