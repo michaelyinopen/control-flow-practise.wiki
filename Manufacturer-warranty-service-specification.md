@@ -13,9 +13,8 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 
 #### The Request
 
-
 <table>
-	<caption>The Request</caption>
+	<caption>Warranty Request</caption>
 	<thead>
 	<tr>
 		<th>Property</th>
@@ -59,7 +58,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>string</td>
 		<td>0</td>
 		<td>1</td>
-		<td>convert to AEDT with format yyyy-MM-ddThh:mm:ssK<br>e.g.&nbsp;2021-03-04T11:52:00+11:00<br>Required except for a Cancel request.</td>
+		<td>convert to AEDT with format yyyy-MM-ddThh:mm:ssK<br>e.g.2021-03-04T11:52:00+11:00<br>Required except for a Cancel request.</td>
 	</tr>
 	<tr>
 		<td>OrderDetails</td>
@@ -70,6 +69,57 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 	</tr>
 	<tbody>
 </table>
+
+<table>
+	<caption>Order Detail</caption>
+	<thead>
+	<tr>
+		<th>Property</th>
+		<th>Value</th>
+		<th>Min</th>
+		<th>Max</th>
+		<th>Remark</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td>OrderId</td>
+		<td>string</td>
+		<td>1</td>
+		<td>1</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td>ProductDetails</td>
+		<td>Verify<br>Commit</td>
+		<td>1</td>
+		<td>1</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td>PurchaserDetail</td>
+		<td>Cancel</td>
+		<td>1</td>
+		<td>1</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td>VendorDetail</td>
+		<td>string</td>
+		<td>1</td>
+		<td>1&nbsp;</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td>OrderTrackingNumber</td>
+		<td>string</td>
+		<td>0</td>
+		<td>1</td>
+		<td>For a Commit request only.</td>
+	</tr>
+	<tbody>
+</table>
+</td>
 #### The Response
 
 #### Exceptions
