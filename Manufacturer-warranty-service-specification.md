@@ -62,7 +62,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 	</tr>
 	<tr>
 		<td>OrderDetails</td>
-		<td></td>
+		<td>Order Detail</td>
 		<td>0</td>
 		<td>1</td>
 		<td>Required except for a Cancel request.</td>
@@ -124,14 +124,84 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 	</tr>
 	<tr>
 		<td>PurchaserDetail</td>
-		<td>Cancel</td>
+		<td>
+			<table>
+				<caption>Purchaser Detail</caption>
+				<thead>
+				<tr>
+					<th>Property</th>
+					<th>Value</th>
+					<th>Min</th>
+					<th>Max</th>
+				</tr>
+				</thead>
+				<tbody>
+				<tr>
+					<td>FirstName</td>
+					<td>string</td>
+					<td>1</td>
+					<td>1</td>
+				</tr>
+				<tr>
+					<td>LastName</td>
+					<td>string</td>
+					<td>1</td>
+					<td>1</td>
+				</tr>
+				<tr>
+					<td>Email</td>
+					<td>string</td>
+					<td>1</td>
+					<td>1</td>
+				</tr>
+				<tbody>
+			</table>
+		</td>
 		<td>1</td>
 		<td>1</td>
 		<td>&nbsp;</td>
 	</tr>
 	<tr>
 		<td>VendorDetail</td>
-		<td>string</td>
+		<td>
+			<table>
+				<caption>Vendor Detail</caption>
+				<thead>
+				<tr>
+					<th>Property</th>
+					<th>Value</th>
+					<th>Min</th>
+					<th>Max</th>
+				</tr>
+				</thead>
+				<tbody>
+				<tr>
+					<td>FirstName</td>
+					<td>string</td>
+					<td>1</td>
+					<td>1</td>
+				</tr>
+				<tr>
+					<td>LastName</td>
+					<td>string</td>
+					<td>1</td>
+					<td>1</td>
+				</tr>
+				<tr>
+					<td>Email</td>
+					<td>string</td>
+					<td>1</td>
+					<td>1</td>
+				</tr>
+				<tr>
+					<td>PhoneNumber</td>
+					<td>string</td>
+					<td>1</td>
+					<td>1</td>
+				</tr>
+				<tbody>
+			</table>
+		</td>
 		<td>1</td>
 		<td>1&nbsp;</td>
 		<td>&nbsp;</td>
