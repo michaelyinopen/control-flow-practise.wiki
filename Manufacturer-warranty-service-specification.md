@@ -438,7 +438,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 
 ## Exceptions
 
-There could be Exceptions that happen, e.g. network error, internal server response, 400 Bad request, and other unexpected exceptions.\
+There could be Exceptions that happen, e.g. network error, 500 internal server error, 400 Bad request, and other unexpected exceptions.\
 We treat network error and unexpected exceptions(in the call to manufacturer's warranty service) the same way.
 
 <details>
