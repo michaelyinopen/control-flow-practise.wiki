@@ -44,7 +44,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>Cancel</td>
 		<td>0</td>
 		<td>1</td>
-		<td>For Cancel only</td>
+		<td>For a Cancel request only</td>
 	</tr>
 	<tr>
 		<td>WarrantyCaseId</td>
@@ -91,7 +91,33 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 	</tr>
 	<tr>
 		<td>ProductDetails</td>
-		<td>Verify<br>Commit</td>
+		<td>
+			<table>
+				<caption>Product Detail</caption>
+				<thead>
+				<tr>
+					<th>Property</th>
+					<th>Value</th>
+					<th>Min</th>
+					<th>Max</th>
+				</tr>
+				</thead>
+				<tbody>
+				<tr>
+					<td>ProductId</td>
+					<td>string</td>
+					<td>1</td>
+					<td>1</td>
+				</tr>
+				<tr>
+					<td>Specification</td>
+					<td>string</td>
+					<td>0</td>
+					<td>1</td>
+				</tr>
+				</tbody>
+			</table>
+		</td>
 		<td>1</td>
 		<td>1</td>
 		<td>&nbsp;</td>
