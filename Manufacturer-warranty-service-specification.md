@@ -295,7 +295,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>string</td>
 		<td>1</td>
 		<td>1</td>
-		<td>In response of a Create request, manufacturer generates the WarrantyCaseID.<br>In other requests, it is same as request.</td>
+		<td>In the response of a Create request, manufacturer generates the WarrantyCaseID.<br>In other requests, it is same as request.</td>
 	</tr>
 	<tr>
 		<td>WarrantyResponseErrors</td>
@@ -325,6 +325,114 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>The request failed with a description of the reason.</td>
 	</tr>
 	<tbody>
+</table>
+
+<table>
+	<caption>Response Body</caption>
+	<thead>
+	<tr>
+		<th>Property</th>
+		<th>Value</th>
+		<th>Min</th>
+		<th>Max</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td>CaseStatus</td>
+		<td>WaitingForClaim<br>Claimed<br>Certified<br>Committed<br>Completed<br>Cancelled</td>
+		<td>1</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>ConformanceIndicator</td>
+		<td>YES<br>NO</td>
+		<td>1</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>OrderReports</td>
+		<td>Order Report</td>
+		<td>1</td>
+		<td>1</td>
+	</tr>
+	<tbody>
+</table>
+
+<table>
+	<caption>Order Report</caption>
+	<thead>
+	<tr>
+		<th>Property</th>
+		<th>Value</th>
+		<th>Min</th>
+		<th>Max</th>
+		<th>Remark</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td>OrderId</td>
+		<td>string</td>
+		<td>1</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>ConformanceIndicator</td>
+		<td>YES<br>NO</td>
+		<td>1</td>
+		<td>1</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td>WarrantyEstimatedAmount</td>
+		<td>number</td>
+		<td>0</td>
+		<td>1</td>
+		<td>An estimation of the warranty amount.</td>
+	</tr>
+	<tr>
+		<td>WarrantyAmount</td>
+		<td>number</td>
+		<td>0</td>
+		<td>1</td>
+		<td>When ConformanceIndicator is YES and WarrantyAmount is not empty, this will be the final quote.</td>
+	</tr>
+	<tr>
+		<td>ConformanceMessages</td>
+		<td>
+			<table>
+				<caption>Conformance Message</caption>
+				<thead>
+				<tr>
+					<th>Property</th>
+					<th>Value</th>
+				</tr>
+				</thead>
+				<tbody>
+				<tr>
+					<td>Level</td>
+					<td>Information<br>Warning<br>Error</td>
+				</tr>
+				<tr>
+					<td>Message</td>
+					<td>string</td>
+				</tr>
+				</tbody>
+			</table>
+		</td>
+		<td>0</td>
+		<td>N</td>
+		<td>When ConformanceIndicator is NO, there will be ConformanceMessages with Level:Error.<br>There can ConformanceMessages with Level:Information or Level:Warning, in all request types.</td>
+	</tr>
+	<tr>
+		<td>WarrantyProof</td>
+		<td>string</td>
+		<td>0</td>
+		<td>1</td>
+		<td>Has value in the response of a Commit request.</td>
+	</tr>
+	</tbody>
 </table>
 
 ## Exceptions
