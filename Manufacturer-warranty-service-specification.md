@@ -1,5 +1,3 @@
-# Manufacturer warranty service specification
-
 The manufacturer provided one http endpoint (POST only) that the seller can call. The type of request is derived from the body. To complete one transaction, the seller has to make several requests.
 
 ## Case Status
