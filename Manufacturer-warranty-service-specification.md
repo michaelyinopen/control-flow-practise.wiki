@@ -451,6 +451,6 @@ The request was successful, in the sense that manufacturer's warranty service pr
 <details>
   <summary>Not to be confused with Warranty Response Errors</summary>
 
-The header of response has Warranty Response Errors, indicating that an error with known cause has occurred, and the request failed.\
+The request is responded, but the response header has Warranty Response Errors, indicating that an error with known cause has occurred, and the request failed.\
 These errors could have special strategies for error reporting and retry/recover, while we treat network error or unknown error differently.
 </details>
