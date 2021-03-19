@@ -29,10 +29,10 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 	<tbody>
 	<tr>
 		<td>RequestId</td>
-		<td>Guid</td>
+		<td>UUID</td>
 		<td>1</td>
 		<td>1</td>
-		<td>&nbsp;</td>
+		<td>Seller generated UUID</td>
 	</tr>
 	<tr>
 		<td>RequestType</td>
@@ -245,9 +245,66 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>Response Body</td>
 		<td>0</td>
 		<td>1</td>
-		<td>Empty when Header has WarrantyResponseErrors</td>
+		<td>Has value unless there are WarrantyResponseErrors in header</td>
 	</tr>
 	</tbody>
+</table>
+
+<table>
+	<caption>Response Header</caption>
+	<thead>
+	<tr>
+		<th>Property</th>
+		<th>Value</th>
+		<th>Min</th>
+		<th>Max</th>
+		<th>Remark</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td>RequestId</td>
+		<td>UUID</td>
+		<td>1</td>
+		<td>1</td>
+		<td>Same as request</td>
+	</tr>
+	<tr>
+		<td>ResponseId</td>
+		<td>UUID</td>
+		<td>1</td>
+		<td>1</td>
+		<td>Manufacturer generated UUID</td>
+	</tr>
+	<tr>
+		<td>RequestType<br></td>
+		<td>Verify<br>Commit</td>
+		<td>1</td>
+		<td>1</td>
+		<td>Same as request</td>
+	</tr>
+	<tr>
+		<td>Action<br></td>
+		<td>Cancel</td>
+		<td>0</td>
+		<td>1</td>
+		<td>Same as request</td>
+	</tr>
+	<tr>
+		<td>WarrantyCaseId</td>
+		<td>string</td>
+		<td>1</td>
+		<td>1</td>
+		<td>In response of a Create request, manufacturer generates the WarrantyCaseID.<br>In other requests, it is same as request.</td>
+	</tr>
+	<tr>
+		<td>WarrantyResponseErrors</td>
+		<td>Warranty Response Error</td>
+		<td>0</td>
+		<td>N</td>
+		<td>The request failed with a description of the reason.</td>
+	</tr>
+	<tbody>
 </table>
 
 ## Exceptions
