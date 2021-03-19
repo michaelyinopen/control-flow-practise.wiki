@@ -13,10 +13,63 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 
 #### The Request
 
-| Property | Value | Remark |
-| - | - | - |
-|| asf | aw |
 
+<table>
+	<caption>The Request</caption>
+	<thead>
+	<tr>
+		<th>Property</th>
+		<th>Value</th>
+		<th>Min</th>
+		<th>Max</th>
+		<th>Remark</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td>RequestId</td>
+		<td>Guid</td>
+		<td>1</td>
+		<td>1</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td>RequestType</td>
+		<td>Verify<br>Commit</td>
+		<td>1</td>
+		<td>1</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td>Action</td>
+		<td>Cancel</td>
+		<td>0</td>
+		<td>1</td>
+		<td>For Cancel only</td>
+	</tr>
+	<tr>
+		<td>WarrantyCaseId</td>
+		<td>string</td>
+		<td>0</td>
+		<td>1</td>
+		<td>Blank for creating the warranty case,<br>required for all other requests.</td>
+	</tr>
+	<tr>
+		<td>TransactionDate</td>
+		<td>string</td>
+		<td>0</td>
+		<td>1</td>
+		<td>convert to AEDT with format yyyy-MM-ddThh:mm:ssK<br>e.g.&nbsp;2021-03-04T11:52:00+11:00<br>Required except for a Cancel request.</td>
+	</tr>
+	<tr>
+		<td>OrderDetails</td>
+		<td></td>
+		<td>0</td>
+		<td>1</td>
+		<td>Required except for a Cancel request.</td>
+	</tr>
+	<tbody>
+</table>
 #### The Response
 
 #### Exceptions
