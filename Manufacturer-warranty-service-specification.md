@@ -1,6 +1,8 @@
+# Manufacturer warranty service specification
+
 The manufacturer provided one http endpoint (POST only) that the seller can call. The type of request is derived from the body. To complete one transaction, the seller has to make several requests.
 
-#### CaseStatus
+## Case Status
 * WaitingForClaim
 * Claimed
 * Certified
@@ -8,10 +10,10 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 * Completed
 * Cancelled
 
-#### Call sequence
+## Call sequence
 [[/images/External-Party-Call-Sequence-sized.svg|alt=External Party Call Sequence]]
 
-#### The Request
+## The Request
 
 <table>
 	<caption>Warranty Request</caption>
@@ -51,7 +53,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>string</td>
 		<td>0</td>
 		<td>1</td>
-		<td>Blank for creating the warranty case,<br>required for all other requests.</td>
+		<td>Empty for creating the warranty case,<br>required for all other requests.</td>
 	</tr>
 	<tr>
 		<td>TransactionDate</td>
@@ -216,6 +218,36 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 	<tbody>
 </table>
 </td>
-#### The Response
 
-#### Exceptions
+## The Response
+
+<table>
+	<caption>Warranty Response</caption>
+	<thead>
+	<tr>
+		<th>Property</th>
+		<th>Value</th>
+		<th>Min</th>
+		<th>Max</th>
+		<th>Remark</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td>Header</td>
+		<td>Response Header</td>
+		<td>1</td>
+		<td>1</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td>Body</td>
+		<td>Response Body</td>
+		<td>0</td>
+		<td>1</td>
+		<td>Empty when Header has WarrantyResponseErrors</td>
+	</tr>
+	</tbody>
+</table>
+
+## Exceptions
