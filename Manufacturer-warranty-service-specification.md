@@ -299,7 +299,27 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 	</tr>
 	<tr>
 		<td>WarrantyResponseErrors</td>
-		<td>Warranty Response Error</td>
+		<td>
+			<table>
+				<caption>Warranty Response Errors</caption>
+				<thead>
+				<tr>
+					<th>Property</th>
+					<th>Value</th>
+				</tr>
+				</thead>
+				<tbody>
+				<tr>
+					<td>Type</td>
+					<td>ServiceNotAvailable<br>InvalidRequest<br>InternalError</td>
+				</tr>
+				<tr>
+					<td>Message</td>
+					<td>string</td>
+				</tr>
+				</tbody>
+			</table>
+		</td>
 		<td>0</td>
 		<td>N</td>
 		<td>The request failed with a description of the reason.</td>
