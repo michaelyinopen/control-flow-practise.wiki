@@ -1,3 +1,6 @@
+> These are made up specifications that this project has to integrate with.\
+> Supposedly, the request/response format is not controlled by us, so our design and implementation has to account for these hard requirements.
+
 The manufacturer provided one http endpoint (POST only) that the seller can call. The type of request is derived from the body. To complete one transaction, the seller has to make several requests.
 
 ## Case Status
@@ -434,3 +437,20 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 </table>
 
 ## Exceptions
+
+There could be Exceptions that happen, e.g. network error, internal server response, 400 Bad request, and other unexpected exceptions.\
+We treat network error and unexpected exceptions(in the call to manufacturer's warranty service) the same way.
+
+<details>
+  <summary>Not to be confused with Conformance:NO</summary>
+
+The body of response with Conformance:NO, indicates that the warranty case has not meet conformance requirements, and the transaction is not ready to take place.\
+The request was successful, in the sense that manufacturer's warranty service processed the request.
+</details>
+
+<details>
+  <summary>Not to be confused with Warranty Response Errors</summary>
+
+The header of response has Warranty Response Errors, indicating that an error with known cause has occurred, and the request failed.\
+These errors could have special strategies for error reporting and retry/recover, while we treat network error or unknown error differently.
+</details>
