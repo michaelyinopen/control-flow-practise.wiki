@@ -3,7 +3,7 @@
 
 The seller(our organisation) assigned us(software developers) to develop something to communicating with manufacturer's warranty service, so that our transactions can include warranties.
 
-**This project is responsible for communicating with manufacturer's warranty service and keeping the records, in the the process of completing a transaction.**
+**This project is responsible for communicating with manufacturer's warranty service and keeping the records, in the process of completing a transaction.**
 
 We decided to build an ASP.NET Core Web API project, that has its own process and its own data storage. It exposed http endpoints for other parts of seller's system to make requests.
 
