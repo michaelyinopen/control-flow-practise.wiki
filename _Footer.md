@@ -1,1 +1,1 @@
-[[Home]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Click links in the menu for the next page
+[[Home]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Click links in the menu to view other pages
