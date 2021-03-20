@@ -61,7 +61,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>string</td>
 		<td>0</td>
 		<td>1</td>
-		<td>convert to AEDT with format yyyy-MM-ddThh:mm:ssK<br>e.g.2021-03-04T11:52:00+11:00<br>Required except for a Cancel request.</td>
+		<td>convert to AEDT with format yyyy-MM-ddThh:mm:ssK<br>e.g. 2021-03-04T11:52:00+11:00<br>Required except for a Cancel request.</td>
 	</tr>
 	<tr>
 		<td>OrderDetails</td>
