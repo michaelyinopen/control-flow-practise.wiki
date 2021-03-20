@@ -3,8 +3,8 @@
 1. Requirements
     1. [[Manufacturer warranty service specification]]
     1. [[Project requirement]] 
-1. Design and Implementation
+1. [[The created service]]
     1. [[Control flow diagrams]]
-    1. [[The created service]]
+1. Key concepts and design decisions
     1. [[Different Request and response format]]
 1. Usage Specifications
