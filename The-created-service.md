@@ -67,7 +67,10 @@ E.g. Data will be separated into a different project, because it handles a conce
 * Common
 * Core
 * Data
+    * Budget
+    * Comprehensive
 * ExternalParty (has proxy to act as the substitute)
 
-Not have a Client project, to avoid coupling between this project and consumer services.
-Also it is unavoidable to manually track what models are exposed and what was updated.
+Not have a Client project (that other service use to call this service), to avoid coupling between this project and consumer services.
+Also it is unavoidable to manually track what models are exposed and what was updated.\
+Instead, provide the specification of http endpoints and request/response format.
