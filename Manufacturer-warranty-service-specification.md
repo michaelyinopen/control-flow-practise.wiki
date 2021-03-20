@@ -431,7 +431,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>string</td>
 		<td>0</td>
 		<td>1</td>
-		<td>Has value in the response of a Commit request.</td>
+		<td>Has value in the response of a Commit request.<br>Seller has to include this warranty proof in the transaction documents.</td>
 	</tr>
 	</tbody>
 </table>
