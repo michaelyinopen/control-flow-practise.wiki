@@ -4,4 +4,4 @@ To make this transaction, the seller has to ask for the price of the warranty be
 
 This project is how the seller communicates with the manufacturer about warranty information.
 * The manufacturer provides a service that the seller can make http requests. [[Manufacturer warranty service specification]]
-* The seller has projects that handle all other aspects of the transaction. This project exposes http request endpoints that those services can call. [[Todo add link to the specification of how to use this project]]
+* The seller has projects that handle all other aspects of the transaction. This project exposes http request endpoints that those services can call. [[Project requirement]]
