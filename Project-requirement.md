@@ -1,7 +1,7 @@
 > We are free to choose the design and implementation details of the project.\
 > We are free to design how other parts of seller's system will consume this project.
 
-The seller(our organisation) assigned us(software developers) to develop something to communicating with manufacturer's warranty service, so that our transactions can include warranties.
+The seller(our organisation) assigned us(software developers) to develop something to communicating with manufacturer's warranty service, so that our transactions can include warranties. The seller already has projects that handle all other aspects of the transaction.
 
 **This project is responsible for communicating with manufacturer's warranty service and keeping the records, in the process of completing a transaction.**
 
