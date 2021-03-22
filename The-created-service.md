@@ -22,7 +22,7 @@ Returns the current status of the warranty case of the order. The current status
 
 The current status always comes from a successful call to manufacturer's warranty service.
 
-The current status might not be up to date to the manufacturer's records. We will need to make a verify call to get the latest.
+The current status might not be up to date to the manufacturer's records. We will need to call manufacturer's warranty service to get the latest.
 
 In the cases where failure happened after a call to manufacturer, the current status can be different from manufacturer's record.\
 e.g. This service requested manufacturer and received a successful response, but failed to save the result due to our database failure. The manufacturer's records will have the latest `CaseStatus`, but is not reflected in our system.\
