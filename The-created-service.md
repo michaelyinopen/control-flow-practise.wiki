@@ -25,7 +25,7 @@ The current status always comes from a successful call to manufacturer's warrant
 The current status might not be up to date to the manufacturer's records. We will need to make a verify call to get the latest.
 
 In the cases where failure happened after a call to manufacturer, the current status can be different from manufacturer's record.\
-e.g. We send the request and received a successful response, but we failed to save the result due to our database failure. The manufacturer's records will have the latest `CaseStatus`, but is not reflected in our system.\
+e.g. This service requested manufacturer and received a successful response, but failed to save the result due to our database failure. The manufacturer's records will have the latest `CaseStatus`, but is not reflected in our system.\
 The manufacturer's warranty service and our request endpoints are designed to be retry-able. So we will need to make the verify call again, until the latest response is saved successfully, and becomes the updated truth in our system.
 
 [Diagram of Get current warranty case verification](https://github.com/michaelyinopen/control-flow-practise/wiki/Control-flow-diagrams#getcurrentwarrantycaseverification)
