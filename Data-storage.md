@@ -1,0 +1,2 @@
+Log style
+index strategy
