@@ -1,11 +1,11 @@
-Separate project with considerations of
+Divide into projects with considerations of
 
 1. Build
 2. Deployment
 3. Logical
 4. Test
 
-E.g. Data will be separated into a different project, because it handles a concern that other parts of solution do not care. Also separately testable.
+E.g. Database and EF Core related code will be separated into the Data project, so that it handles a concern that other parts of solution do not care. Also separately testable.
 
 ## Projects
 * Api
