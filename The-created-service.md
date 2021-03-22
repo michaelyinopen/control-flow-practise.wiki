@@ -1,4 +1,4 @@
-This project exposes 3 http endpoints to
+This project exposes 3 http endpoints to other services in seller's system
 1. Verify
 1. Get current warranty case verification
 1. Get warranty proof
