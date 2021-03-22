@@ -5,18 +5,36 @@ This project exposes 3 http endpoints to
 
 ## Verify
 
-Makes call(s) to manufacturer's warranty service, and recording and saving what happens.\
+Makes call(s) to manufacturer's warranty service, while recording and saving what happens.\
 We classified the `operation`s that seller's services need
-- [[Create|Create Operation]]
+- [[Create|Create Operation]] // change to links to sections
 - [[Verify|Verify Operation]]
 - [[Commit|Commit Operation]]
 - [[Cancel|Cancel Operation]]
 
-They correspond to the combinations of `RequestType` and `Action` of the external call.
+They correspond to combinations of `RequestType` and `Action` of the external call.
+
+[Diagram of Verify](https://github.com/michaelyinopen/control-flow-practise/wiki/Control-flow-diagrams#getcurrentwarrantycaseverification)
 
 ## Get current warranty case verification
 
+Returns the current status of the warranty case of the order. The current status is the source of truth in our system.
+
+The current status always comes from a successful call to manufacturer's warranty service.
+
+The current status might not be up to date to the manufacturer's records. We will need to make a verify call to get the latest.
+
+In the cases where failure happened after a call to manufacturer, the current status can be different from manufacturer's record.\
+e.g. We send the request and received a successful response, but we failed to save the result due to our database failure. The manufacturer's records will have the latest `CaseStatus`, but is not reflected in our system.\
+The manufacturer's warranty service and our request endpoints are designed to be retry-able. So we will need to make the verify call again, until the latest response is saved successfully, and becomes the updated truth in our system.
+
+[Diagram of Get current warranty case verification](https://github.com/michaelyinopen/control-flow-practise/wiki/Control-flow-diagrams#getcurrentwarrantycaseverification)
+
 ## Get warranty proof
+
+Returns the warranty proof provided by manufacturer's response of a commit call. We include this in the transaction documents.
+
+[Diagram of Get warranty proof](https://github.com/michaelyinopen/control-flow-practise/wiki/Control-flow-diagrams#getwarrantyproof)
 
 ## Other capabilities
 
