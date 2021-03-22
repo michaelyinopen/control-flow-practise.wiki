@@ -22,11 +22,15 @@ Returns the current status of the warranty case of the order. The current status
 
 The current status always comes from a successful call to manufacturer's warranty service.
 
-The current status might not be up to date to the manufacturer's records. We will need to call manufacturer's warranty service to get the latest.
+<details>
+  <summary>When the current status is not updated to manufacturer's records</summary>
 
-In the cases where failure happened after a call to manufacturer, the current status can be different from manufacturer's record.\
+The current status will be different from the manufacturer's records, because of actions done in manufacturer's system. We will need to call manufacturer's warranty service to get the latest.
+
+The difference can also be caused by  a failure in this service, that happened after a call to the manufacturer.\
 e.g. This service requested manufacturer and received a successful response, but failed to save the result due to our database failure. The manufacturer's records will have the latest `CaseStatus`, but is not reflected in our system.\
 The manufacturer's warranty service and our request endpoints are designed to be retry-able. So we will need to make the verify call again, until the latest response is saved successfully, and becomes the updated truth in our system.
+</details>
 
 [Diagram of Get current warranty case verification](https://github.com/michaelyinopen/control-flow-practise/wiki/Control-flow-diagrams#getcurrentwarrantycaseverification)
 
