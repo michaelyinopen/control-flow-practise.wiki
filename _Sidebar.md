@@ -9,4 +9,8 @@
 1. Key concepts and design decisions
     1. [[Projects structure]]
     1. [[Different Request and response format]]
-1. Usage Specifications
+    1. [[Data storage]]
+    1. [[Error Handling]]
+    1. [[The result type]]
+    1. [[Successful condition]]
+1. [[Usage Specifications]]
