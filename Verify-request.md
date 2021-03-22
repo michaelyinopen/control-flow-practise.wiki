@@ -7,7 +7,13 @@ Creates the warranty case for the order, manufacturer generates the warranty cas
 Creates the warranty case for the order, manufacturer generates the warranty case id.
 
 ## Commit
-Creates the warranty case for the order, manufacturer generates the warranty case id.
+Called during transaction, notifies manufacturer that we have reserved money from purchaser, and are committed to pay the price of warranty. We will send the `OrderTrackingNumber` and manufacturer will respond with the warranty proof, which will be needed in transaction documents.
+
+Pre-commit verify
+
+// link to successful condition
 
 ## Cancel
 Creates the warranty case for the order, manufacturer generates the warranty case id.
+
+// link to successful condition
