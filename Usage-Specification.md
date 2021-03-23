@@ -2,13 +2,11 @@ state transition diagram
 
 (query vs command(Get vs Verify), having side effect or not, different symbol)
 
-## Http endpoints
-
-### Verify
+## Verify endpoint
 ```
 POST /warranty-case
 ```
-#### Request
+### Request
 
 <table>
 	<caption>VerifyWarrantyCaseRequest<br></caption>
@@ -138,7 +136,7 @@ POST /warranty-case
 	<tbody>
 </table>
 
-#### Response
+### Response
 
 <table>
 	<caption>VerifyWarrantyCaseRequest<br></caption>
@@ -254,21 +252,21 @@ POST /warranty-case
 	<tbody>
 </table>
 
-### Get current warranty case verification
+## Get current warranty case verification endpoint
 ```
 GET /warranty-case?orderId={orderId}
 ```
-#### Response
+### Response
 
-### Get warranty proof
+## Get warranty proof endpoint
 ```
 GET /warranty-case/warranty-proof?orderId={orderId}
 ```
-#### Response
+### Response
 
-### Common
+## Common
 
-#### Failure type
+### Failure type
 <table >
 	<thead>
 	<tr>
