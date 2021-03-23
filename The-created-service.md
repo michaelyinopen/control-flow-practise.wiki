@@ -49,3 +49,8 @@ Returns the warranty proof provided by manufacturer's response of a commit call.
 
 - use saved the data for a scheduled error report
 - use information for a retry mechanism
+
+## Abstracted away from other parts of our system
+- RequestId
+- Saving of the current status, and the history in our system
+- Saving of the raw request and responses to manufacturer's warranty service
