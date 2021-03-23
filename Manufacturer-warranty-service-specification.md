@@ -397,7 +397,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>number</td>
 		<td>0</td>
 		<td>1</td>
-		<td>When ConformanceIndicator is YES and WarrantyAmount is not empty, this will be the final quote.</td>
+		<td>When ConformanceIndicator is YES and WarrantyAmount is not empty, this will be a potential final quote.</td>
 	</tr>
 	<tr>
 		<td>ConformanceMessages</td>
