@@ -178,13 +178,13 @@ POST /warranty-case
 		<td>string</td>
 		<td>0</td>
 		<td>1</td>
-		<td>Has value when there is a Failure type</td>
+		<td>Has value when there is a Failure Type</td>
 	</tr>
 	<tbody>
 </table>
 
 <table>
-	<caption>Warranty Case Response<br></caption>
+	<caption>Warranty Case Response</caption>
 	<thead>
 	<tr>
 		<th>Property</th>
@@ -240,16 +240,16 @@ POST /warranty-case
 	<tr>
 		<td>WarrantyAmount</td>
 		<td>decimal</td>
-		<td>null</td>
 		<td>0</td>
 		<td>1</td>
+		<td>&nbsp;</td>
 	</tr>
 	<tr>
 		<td>ConformanceMessages</td>
 		<td>Conformance Message</td>
 		<td>0</td>
 		<td>N</td>
-		<td>When Conformance is false, there will be ConformanceMessages with Level:Error.<br style="color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;;"><span style="color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;;">There can ConformanceMessages with Level:Information or Level:Warning, in all request types.</span></td>
+		<td>When Conformance is false, there will be ConformanceMessages with Level:Error.<br>There can ConformanceMessages with Level:Information or Level:Warning, in all request types.</td>
 	</tr>
 	<tbody>
 </table>
