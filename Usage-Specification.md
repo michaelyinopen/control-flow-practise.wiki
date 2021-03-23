@@ -168,7 +168,7 @@ POST /warranty-case
 	</tr>
 	<tr>
 		<td>FailureType</td>
-		<td>FailureType<br></td>
+		<td><a href="#FailureType">Failure Type</td>
 		<td>0</td>
 		<td>1</td>
 		<td>Has value when <code>IsSuccess=false</code></td>
@@ -183,6 +183,21 @@ POST /warranty-case
 	<tbody>
 </table>
 
+### Get current warranty case verification
+```
+GET /warranty-case?orderId={orderId}
+```
+#### Response
+
+### Get warranty proof
+```
+GET /warranty-case/warranty-proof?orderId={orderId}
+```
+#### Response
+
+### Common
+
+#### Failure type
 <table >
 	<thead>
 	<tr>
@@ -211,15 +226,3 @@ POST /warranty-case
 	<tr><td>WarrantyServiceInternalErrorFailure</td></tr>
 	</tbody>
 </table>
-
-### Get current warranty case verification
-```
-GET /warranty-case?orderId={orderId}
-```
-#### Response
-
-### Get warranty proof
-```
-GET /warranty-case/warranty-proof?orderId={orderId}
-```
-#### Response
