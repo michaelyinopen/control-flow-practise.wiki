@@ -6,6 +6,7 @@
 1. [[The created service]]
     1. [[Control flow diagrams]]
     1. [[Verify request]]
+1. [[Usage Specification]]
 1. Key concepts and design decisions
     1. [[Projects structure]]
     1. [[Different Request and response format]]
@@ -13,4 +14,4 @@
     1. [[Error Handling]]
     1. [[The result type]]
     1. [[Successful condition]]
-1. [[Usage Specification]]
+    1. [[Miscellaneous]]
