@@ -7,10 +7,10 @@ This project exposes 3 http endpoints to other services in seller's system
 
 Makes call(s) to manufacturer's warranty service, while recording and saving what happens.\
 We classified the `operation`s that seller's services need
-- [[Create|Create Operation]] // change to links to sections
-- [[Verify|Verify Operation]]
-- [[Commit|Commit Operation]]
-- [[Cancel|Cancel Operation]]
+- [Create](https://github.com/michaelyinopen/control-flow-practise/wiki/Verify-request#create)
+- [Verify](https://github.com/michaelyinopen/control-flow-practise/wiki/Verify-request#verify)
+- [Commit](https://github.com/michaelyinopen/control-flow-practise/wiki/Verify-request#commit)
+- [Cancel](https://github.com/michaelyinopen/control-flow-practise/wiki/Verify-request#cancel)
 
 They correspond to combinations of `RequestType` and `Action` of the external call.
 
