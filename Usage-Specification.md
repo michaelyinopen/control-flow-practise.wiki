@@ -168,7 +168,7 @@ POST /warranty-case
 	</tr>
 	<tr>
 		<td>FailureType</td>
-		<td><a href="#FailureType">Failure Type</td>
+		<td><a href="#Failure-Type">Failure Type</td>
 		<td>0</td>
 		<td>1</td>
 		<td>Has value when <code>IsSuccess=false</code></td>
