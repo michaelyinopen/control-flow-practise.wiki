@@ -10,7 +10,8 @@ Why create a different object structure for the request/response, and not direct
 
 - External party specific formatting (TransactionDateTime)
 - Transforming RequestType and Action into Operation, for clarity to our system.
-`Operation=Cancel` vs `RequestType=Verify and Action=Cancel`
+    - `Operation=Cancel` vs
+    - `RequestType=Verify and Action=Cancel`
 - flatten the structure. e.g. PurchaserDetail, so that it is easier to consume
 - Only support one Order and one Product
 
