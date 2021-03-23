@@ -13,4 +13,4 @@
     1. [[Error Handling]]
     1. [[The result type]]
     1. [[Successful condition]]
-1. [[Usage Specifications]]
+1. [[Usage Specification]]
