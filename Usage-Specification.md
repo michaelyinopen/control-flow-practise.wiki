@@ -9,7 +9,7 @@ POST /warranty-case
 ### Request
 
 <table>
-	<caption>VerifyWarrantyCaseRequest<br></caption>
+	<caption>Verify Warranty Case Request</caption>
 	<thead>
 	<tr>
 		<th>Property</th>
@@ -139,7 +139,7 @@ POST /warranty-case
 ### Response
 
 <table>
-	<caption>VerifyWarrantyCaseRequest<br></caption>
+	<caption>Verify Warranty Case Request</caption>
 	<thead>
 	<tr>
 		<th>Property</th>
@@ -159,14 +159,14 @@ POST /warranty-case
 	</tr>
 	<tr>
 		<td>WarrantyCaseResponse</td>
-		<td>Warranty Case Response</td>
+		<td><a href="#Warranty-Case-Response">Warranty Case Response</a></td>
 		<td>0</td>
 		<td>1</td>
 		<td>Has value when the request updated the current warranty case verification in our system.<br>Can have value even if <code>IsSuccess=false</code>.</td>
 	</tr>
 	<tr>
 		<td>FailureType</td>
-		<td><a href="#Failure-Type">Failure Type</td>
+		<td><a href="#Failure-Type">Failure Type</a></td>
 		<td>0</td>
 		<td>1</td>
 		<td>Has value when <code>IsSuccess=false</code></td>
@@ -181,6 +181,21 @@ POST /warranty-case
 	<tbody>
 </table>
 
+## Get current warranty case verification endpoint
+```
+GET /warranty-case?orderId={orderId}
+```
+### Response
+
+## Get warranty proof endpoint
+```
+GET /warranty-case/warranty-proof?orderId={orderId}
+```
+### Response
+
+## Common
+
+### Warranty Case Response
 <table>
 	<caption>Warranty Case Response</caption>
 	<thead>
@@ -251,20 +266,6 @@ POST /warranty-case
 	</tr>
 	<tbody>
 </table>
-
-## Get current warranty case verification endpoint
-```
-GET /warranty-case?orderId={orderId}
-```
-### Response
-
-## Get warranty proof endpoint
-```
-GET /warranty-case/warranty-proof?orderId={orderId}
-```
-### Response
-
-## Common
 
 ### Failure type
 <table >
