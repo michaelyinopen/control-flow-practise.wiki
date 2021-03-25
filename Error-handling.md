@@ -17,7 +17,7 @@ The difference can be corrected by making another verify call to the manufacture
 
 ## Current status
 
-The last saved "performed operation". (`Operation=Commit` has two performed operations, pre-commit verify and commit)\
+The current status is the last saved "performed operation". (`Operation=Commit` has two performed operations, pre-commit verify and commit)\
 It will be returned by [Get current warranty case verification](https://github.com/michaelyinopen/control-flow-practise/wiki/The-created-service#get-current-warranty-case-verification) request.\
 The current status is used as the source of truth in seller's other services.
 
