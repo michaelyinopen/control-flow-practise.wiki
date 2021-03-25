@@ -1,4 +1,4 @@
-For the order or calling these endpoints, see [[Usage Diagram]].
+For the order of calling these endpoints, see [[Usage Diagram]].
 
 ## Verify endpoint
 ```
