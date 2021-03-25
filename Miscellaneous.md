@@ -1,5 +1,11 @@
 SlugifyParameterTransformer
 
+## My thoughts
+
+### Things that are remarkably well
+
+### Things that are dumb, unresolved
+
 ## Microservice vs library
 
 List the characteristics
