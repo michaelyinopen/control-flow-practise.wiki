@@ -1,3 +1,5 @@
+For the order or calling these endpoints, see [[Usage Diagram]].
+
 ## Verify endpoint
 ```
 POST /warranty-case
