@@ -5,6 +5,7 @@ SlugifyParameterTransformer
 ### Things that are remarkably well
 
 ### Things that are dumb, unresolved
+- Way too much time spent on this documentation, probably will not used for anything important, lack of documentation is not deadly.
 
 ## Microservice vs library
 
