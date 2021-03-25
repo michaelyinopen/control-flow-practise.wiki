@@ -18,9 +18,9 @@ Usually one request has one performed operation, but the `Commit` request that h
 ## `data project`s
 
 - Exposes dbContext directly.
-- Does not hide the that we use relational database and Entity Framework Core, from `core project`.
+- Does not hide that we use relational database and Entity Framework Core, from `core project`.
 - `data model` has Database/EF Core/persistence specific details, e.g. the Id.
-- There is no 1-1 mapping between `data model` and `common model`. `WarrantyService` implements the conversion for the specific usage.
+- There is no 1-1 mapping between `data model` and `common model`. `WarrantyService` implements the conversion for each specific usage.
 - `core project` has wrappers e.g. `ComprehensiveDataWrapper` to
     - remove using ComprehensiveDataDbContext from other parts of `core project`
     - catch exception and return failure `Result`
@@ -34,7 +34,7 @@ To get warranty proof, first query Warranty Case Verification, then query Warran
 <summary>Alternatives that could work but we (intentionally or retroactively) chose not to</summary>
 
 <ul>
-<li>Querying WarrantyProof directly, but two queries are more failure proof (one is saved but the other is not).</li>
+<li>Querying WarrantyProof directly, but using two queries are more failure proof (saved in one table but not the other).</li>
 <li>Saving in one update.<br>Why not?<br>To keep saving Warranty Case Verification as simple as possible.<br>Also to isolate saving warranty proof into its own step.</li>
 </ul>
 </details>
@@ -49,15 +49,15 @@ To get warranty proof, first query Warranty Case Verification, then query Warran
 
 - JSON string columns\
 We store serialized JSON in a string column, e.g. `WarrantyCaseVerification.ConvertedResponse`.\
-On the other hand, data for indexing, querying or have meaning on their own has their own column.\
-Other useful information from the JSON can also be saved in their own column/ FK table, but there is no need now.
+On the other hand, data for indexing, querying or data that have meaning on their own, has their own columns.\
+Other useful information from the JSON can also be saved in their own columns/ FK tables, but there is no need for now.
     - Pro
         1. Do not need to create columns/ FK tables for the complex structure, and the data in JSON are meaningless on their own
         1. No need to change database schema if structure of data changes
     - Con
         1. Serialize /deserialize when saving
         1. Cannot/difficult to query data in the JSON
-        1. Complexity when changing structure of data in the JSON
+        1. Complexity to migrate data, when changing structure of data in the JSON
 
 ## Index strategy
 
