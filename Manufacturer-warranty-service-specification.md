@@ -346,7 +346,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>ConformanceIndicator</td>
+		<td>ConformanceIndicator(*)</td>
 		<td>YES<br>NO</td>
 		<td>1</td>
 		<td>1</td>
@@ -383,7 +383,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		<td>YES<br>NO</td>
 		<td>1</td>
 		<td>1</td>
-		<td>&nbsp;</td>
+		<td>(*)</td>
 	</tr>
 	<tr>
 		<td>WarrantyEstimatedAmount</td>
@@ -424,7 +424,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 		</td>
 		<td>0</td>
 		<td>N</td>
-		<td>When ConformanceIndicator is NO, there will be ConformanceMessages with Level:Error.<br>There can ConformanceMessages with Level:Information or Level:Warning, in all request types.</td>
+		<td>When ConformanceIndicator is NO, there will be ConformanceMessages with Level:Error.<br>There can ConformanceMessages with Level:Information or Level:Warning, in all request types.<br>(*)</td>
 	</tr>
 	<tr>
 		<td>WarrantyProof</td>
@@ -435,6 +435,8 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 	</tr>
 	</tbody>
 </table>
+
+(*) **ConformanceIndicator and CaseStatus always refers to the WarrantyCase, never refers to the latest request.**
 
 ## Exceptions
 
