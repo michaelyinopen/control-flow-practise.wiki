@@ -436,7 +436,7 @@ The manufacturer provided one http endpoint (POST only) that the seller can call
 	</tbody>
 </table>
 
-(*) **ConformanceIndicator and CaseStatus always refers to the WarrantyCase, never refers to the latest request.**
+(*) **ConformanceIndicator and CaseStatus always refer to the Warranty Case, never refer to the latest request.**
 
 ## Exceptions
 
