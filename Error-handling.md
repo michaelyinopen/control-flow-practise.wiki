@@ -26,13 +26,12 @@ The current status is used as the source of truth in seller's other services.
 The request is only successful when
 
 - called manufacturer's warranty service without failure, and
-- everything saved, and
-- the response CaseStatus is as expected for the performed operation
-- the performed operation is saved and therefore updated the current status
+- the response CaseStatus is as expected for the performed operation and
+- the performed operation and everything are saved and therefore updated the current status
 
 ## When `IsSuccess=false` but contains `WarrantyCaseResponse`
 
-The response contains `WarrantyCaseResponse`, if the verify request updated the current status.\
+The response contains `WarrantyCaseResponse`, when the verify request updated the current status.\
 The requesting service could be interested to know that the verify request resulted in a current status update, regardless of the request's success.\
 E.g. Commit request with updated data, will result in `CaseStatus` reverted to `Claimed`. The requesting could use `IsSuccess=false` to know the Committed failed, and use the `WarrantyCaseResponse` to change the displayed status, potentially update to the new warranty amount and etc.
 
