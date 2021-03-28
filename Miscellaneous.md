@@ -65,3 +65,6 @@ Most languages do not have a good mechanism for defining an explicit **Published
 A business capability represents what a business does in a particular domain to fulfill its objectives and responsibilities.
 
 **Deploy scale resource tech stack**
+
+## version code and documentation
+Add a change-log
