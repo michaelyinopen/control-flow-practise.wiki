@@ -38,4 +38,6 @@ E.g. Commit request with updated data, will result in `CaseStatus` reverted to `
 
 ## Conformance Error
 
-... todo
+`ConformanceIdicator=NO` means the manufacturer had processed the call, but there are details that does not conform to their requirements, and the warranty case is not ready for transaction.
+
+Conformance message of all levels should be displayed to the purchaser, so that they can follow the instructions to proceed.
