@@ -72,5 +72,9 @@ use nullable reference type and have constructors to initialize non-nullable pro
 Functional Programming?
 
 
-## version code and documentation
-Add a change-log
+## Versioning Wiki and code base
+This Wiki and the code base have version tags.\
+In a release, add a change-log that specifies the changes between versions, and update the content of Wiki, and the version badges in README.md and Wiki's Home.md.\
+If you decided to not update Wiki in a new release, adding a change-log that says Wiki not updated would be helpful.\
+If only want to include key changes in the change-log, phrases like `and more...` would be helpful.\
+If the release version is different from the Wiki's stated version, the documentation might be out of date.
