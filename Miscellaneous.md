@@ -66,5 +66,11 @@ A business capability represents what a business does in a particular domain to 
 
 **Deploy scale resource tech stack**
 
+## Syntax
+use nullable reference type and have constructors to initialize non-nullable properties, because cannot use C# 9 features like record type
+
+Functional Programming?
+
+
 ## version code and documentation
 Add a change-log
