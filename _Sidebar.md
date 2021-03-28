@@ -13,6 +13,6 @@
     1. [[Different Request and response format]]
     1. [[Data storage]]
     1. [[Error Handling]]
-    1. [[The result type]]
+    1. [[The result type and failures]]
     1. [[Successful condition]]
     1. [[Miscellaneous]]
