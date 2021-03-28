@@ -5,7 +5,7 @@ Success Condition
 |------------|--------------------|---------------------|----------|
 | Create | - | - | WarrantyCaseId generated (Validation) |
 | Verify | - | - | -
-| Verify before Commit | Yes (Validation) | Certified | WarrantyAmount not null (Validation)
+| Verify before Commit | Yes (Validation) | Certified (or above) | WarrantyAmount not null (Validation)
 | Commit | Yes (Validation) | Committed (or Completed) | WarrantyAmount not null, have WarrantyProof (Validation)
 | Cancel | - | Cancelled
 
