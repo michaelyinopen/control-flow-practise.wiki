@@ -1,3 +1,5 @@
+![version](https://img.shields.io/badge/version-v0.1.0--alpha.1-blue)
+
 Welcome to the control-flow-practise wiki!
 
 [README](https://github.com/michaelyinopen/control-flow-practise/blob/main/README.md)
