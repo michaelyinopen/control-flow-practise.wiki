@@ -14,7 +14,11 @@ Different `FailureType`s represents the kind of error that happened.\
 `FailureType` and can imply which step the failure occurred, e.g. `ControlFlowPractise.Core.FailureClassification`.
 - `IFailure` interface (that has `FailureType` and `Message`), and
 - Concrete `IFailure` classes for each `FailureType`\
-Concrete `IFailure` classes specifies what additional information that the failure has. E.g. `GetWarrantyProofFailure` has an `IsNotFound` value.
+Concrete `IFailure` classes specifies what additional information that the failure has. E.g. `GetWarrantyProofFailure` has an `IsNotFound` value; `SuccessfulConditionFailure` has `WarrantyCaseResponse`.
 
 ## Functional Programming
-..
+Some of the concepts used comes from Functional Programming, like `Result` and `Unit`, but the code mostly does not follow FP paradigms, e.g. side effects, imperative.
+
+`Result` does not have the map, bind or other functions that are required in a monad. It merely carries the Success/Failure result, and all the "glue code" that connects the results together are explicitly written for each usage.
+
+The intention is to use the easiest(most familiar to me) way to leveraging the clarity that `Result` provides.
