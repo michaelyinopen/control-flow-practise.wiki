@@ -74,7 +74,7 @@ Functional Programming?
 
 ## Versioning Wiki and codebase
 This Wiki and the codebase have version tags.\
-In a release, add a change-log that specifies the changes between versions, and update the content of Wiki, and the version badges in README.md and Wiki's Home.md.\
-If you decided to not update Wiki in a new release, adding a change-log that says Wiki not updated would be helpful.\
-If only want to include key changes in the change-log, phrases like `and more...` would be helpful.\
+In a release, add a changelog that specifies the changes between versions, and update the content of Wiki, and the version badges in README.md and Wiki's Home.md.\
+If you decided to not update Wiki in a new release, adding a changelog that says Wiki not updated would be helpful.\
+If you only want to include key changes in the changelog, phrases like `and more...` would be helpful.\
 If the release version is different from the Wiki's stated version, the documentation might be out of date.
