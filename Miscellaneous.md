@@ -44,8 +44,8 @@ Other unused considerations
 
 ## Testing
 Have automatically executable xUnit tests, for each method of `ControlFlowPractice.Core.WarrantyService`.\
-I use these test for some confirmation that the code works. Disinterested in the unit test, integration test dichotomy.\
-Real implementations of DI injected objects are used in the tests, except `IExternalPartyProxy` is `MOQ` mocked and `DbContext`s uses localDb databases that are created and initialised every time the tests are run.\
+I use these test for some confirmation that the code works. Disinterested in the unit test/integration test dichotomy.\
+Real implementations of DI injected objects are used in the tests, except `IExternalPartyProxy` is `MOQ` mocked and `DbContext`s uses localDb databases that are created and initialised every time the tests run.\
 
 Test cases are designed to have representative success and failure test case for each method.\
 To reduce the volume of code/test case data, the test cases do not cover all variations. There are just enough test cases to confirmation that the code works, and have the ability to reproduce all variations by small modifications on the test cases.
