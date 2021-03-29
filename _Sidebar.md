@@ -7,7 +7,6 @@
     1. [[Control flow diagrams]]
     1. [[Verify request]]
     1. [[Usage Specification]]
-        1. [[Usage diagram]]
 1. Key concepts and design decisions
     1. [[Projects structure]]
     1. [[Different Request and response format]]
