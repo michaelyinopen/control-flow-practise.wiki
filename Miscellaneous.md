@@ -20,15 +20,27 @@ Characteristics of microservices that this project follows
 - Exposes a explicitly published interface (the ASP.NET Core API).
 - Independently deployable: hence independent replaceable, upgradeable and scalable
 
+<details>
+<summary>
 Other unused considerations
-- Share database with other services\
-Pro: easier to query\
-Con:
-    - the deployment will not be independent
-    - need to define "ownership" of the data
-    - couple with other services through database, not the explicitly published interface
-- Could change to provide the service asynchronoulsy because we do not know the latency of the external(manufacturer) service. The caller will start by sending a message, and use some kind of orchestrator to get notified by the notification message. This project, instead of a WebApi, will have messages handlers that listens and handles, and will send notification messages in the end.\
-We do not need this complexity for now.
+</summary>
+<ul>
+    <li>Share database with other services<br>
+        Pro: easier to query<br>
+        Con: easier to query<br>
+        <ul>
+			<li>the deployment will not be independent</li>
+			<li>need to define "ownership" of the data</li>
+			<li>couple with other services through database, not the explicitly published interface</li>
+        </ul>
+	</li>
+    <li>Could change to provide the service asynchronoulsy because we do not know the latency of the external(manufacturer) service.
+		The caller will start by sending a message, and use some kind of orchestrator to get notified by the notification message.
+		This project, instead of a WebApi, will have messages handlers that listens and handles, and will send notification messages in the end.<br>
+		We do not need this complexity for now.
+	</li>
+</ul>
+</details>
 
 ## My thoughts
 
