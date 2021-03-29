@@ -1,4 +1,4 @@
-![version](https://img.shields.io/badge/version-v0.1.0--alpha.1-blue)
+![version](https://img.shields.io/badge/version-v1.0.0-blue)
 
 Welcome to the control-flow-practise wiki!
 
