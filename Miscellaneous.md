@@ -59,6 +59,6 @@ To reduce the volume of code/test case data, the test cases do not cover all var
 
 
 ### Things that are dumb, unresolved
-- Way too much time spent on these documentation, probably will not used for anything important, lack of documentation is not deadly.\
-    - 3361 C# LOC vs\
+- Way too much time spent on these documentation, probably will not used for anything important, lack of documentation is not deadly.
+    - 3361 C# LOC vs
     - 1221 Wiki non-empty lines
